@@ -82,7 +82,7 @@ const cars = [
     type: "Wagon",
     price: 40,
     deposit: 200,
-    image: "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=1470",
+    image: "https://images.pexels.com/photos/17451051/pexels-photo-17451051.jpeg",
     rating: 4.4,
     features: ["7 Seats", "Extra Cargo", "Safe"]
   }
